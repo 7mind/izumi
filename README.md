@@ -111,7 +111,7 @@ Projects powered by Izumi
 Izumi on other platforms
 ========================
 
-1.[DICS](https://github.com/PlayQ/dics) - Dependency Injection for C#, an advanced re-implementation of `distage-core` for C# based on Roslyn Analyzers, with extensive Unity support. Battle-tested.
+1. [DICS](https://github.com/PlayQ/dics) - Dependency Injection for C#, an advanced re-implementation of `distage-core` for C# based on Roslyn Analyzers, with extensive Unity support. Battle-tested.
 2. [Gore](https://github.com/7mind/gore) - a full-featured re-implementation of `distage-core` for Go.
 3. [Chibi Izumi for Python](https://github.com/7mind/izumi-chibi-py) - a basic re-implementation of `distage-core` for Python.
 4. [Chibi Izumi for Typescript](https://github.com/7mind/izumi-chibi-ts) - a basic re-implementation of `distage-core` for Typescript.
